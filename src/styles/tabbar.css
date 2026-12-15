@@ -1,0 +1,60 @@
+body {
+  padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+}
+.tbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 35;
+  display: flex;
+  background: var(--card);
+  border-top: 2px solid var(--ac);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.tb {
+  flex: 1;
+  height: 58px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  background: none;
+  border: 0;
+  color: var(--mut);
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  position: relative;
+}
+.tb svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.tb.on {
+  color: var(--ac);
+}
+.tb.bump {
+  animation: bump 0.35s;
+}
+#cnt {
+  position: absolute;
+  top: 3px;
+  left: calc(50% + 6px);
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background: var(--ac);
+  color: #fff;
+  font-size: 0.72rem;
+  line-height: 20px;
+  padding: 0 5px;
+  text-align: center;
+}

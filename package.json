@@ -1,0 +1,17 @@
+{
+  "name": "speed-repas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site de commande en ligne du restaurant Speed Repas (Karpala, Ouagadougou)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "vite": "^5.4.11"
+  }
+}

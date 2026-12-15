@@ -1,0 +1,125 @@
+.ov {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 40;
+}
+.cart {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(420px, 100%);
+  z-index: 41;
+  background: var(--bg);
+  border-left: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(105%);
+  visibility: hidden;
+  transition:
+    transform 0.3s,
+    visibility 0.3s;
+  padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
+}
+.cart.open {
+  transform: none;
+  visibility: visible;
+}
+.ch {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.ch h3 {
+  margin: 0;
+}
+.ch button {
+  background: none;
+  border: 0;
+  color: var(--tx);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+#items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 16px;
+}
+.r {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.r small {
+  color: var(--mut);
+}
+.q {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.q button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--ac);
+  background: none;
+  color: var(--tx);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.empty {
+  color: var(--mut);
+  text-align: center;
+  padding: 30px 0;
+}
+.cf {
+  padding: 14px 16px;
+  border-top: 1px solid var(--line);
+}
+.tt {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.cf input {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--tx);
+  font: inherit;
+  margin-bottom: 10px;
+}
+.cf .btn {
+  display: block;
+  text-align: center;
+  width: 100%;
+}
+.cf .btn.off {
+  opacity: 0.45;
+  pointer-events: none;
+}
+.hint {
+  margin: 0 0 10px;
+  color: var(--ac);
+  font-size: 0.85rem;
+}
+.lnk {
+  display: block;
+  margin: 10px auto 0;
+  background: none;
+  border: 0;
+  color: var(--mut);
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+}

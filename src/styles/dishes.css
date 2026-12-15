@@ -1,0 +1,121 @@
+.media {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.media img,
+.media video {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+.media.empty {
+  display: block;
+}
+.media.empty span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16/9;
+  border: 2px dashed var(--line);
+  border-radius: 12px;
+  color: var(--mut);
+  background: var(--card);
+  font-size: 0.95rem;
+}
+li.nt {
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "tx ad" "pr fv";
+}
+.tx {
+  grid-area: tx;
+}
+.p {
+  grid-area: pr;
+}
+li .o {
+  grid-area: ad;
+}
+.th {
+  grid-area: th;
+  grid-row: 1 / span 2;
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px dashed var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--mut);
+  font-size: 0.7rem;
+}
+.th.f {
+  border: 0;
+  cursor: zoom-in;
+}
+.th img,
+.th video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.lb[hidden] {
+  display: none;
+}
+.lb img,
+.lb video {
+  width: min(100%, 900px);
+  height: auto;
+  max-height: calc(100vh - 100px);
+  object-fit: contain;
+  border-radius: 12px;
+  animation: zin 0.25s;
+}
+@keyframes zin {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+}
+.lb::after {
+  content: "✕";
+  position: absolute;
+  top: calc(12px + env(safe-area-inset-top, 0px));
+  right: 18px;
+  color: #fff;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+nav a {
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+nav a.on,
+nav a:active {
+  background: var(--ac);
+  border-color: var(--ac);
+  color: #fff;
+}
+nav {
+  padding-left: 64px;
+  padding-right: 64px;
+}
