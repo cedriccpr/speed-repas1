@@ -9,6 +9,12 @@
       content="Speed Repas : pizzas, burgers, chawarmas, poulet pané ou grillé et menus complets. Commandez par WhatsApp."
     />
     <link rel="icon" type="image/jpeg" href="/images/logo.jpg" />
+    <script>
+      // L'animation d'ouverture ne se rejoue pas quand on actualise la page.
+      try {
+        if (sessionStorage.getItem("sr_intro")) document.documentElement.classList.add("no-intro");
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div class="intro" id="intro">
@@ -420,6 +426,10 @@
         />
         <p id="hint" class="hint" hidden>
           Indiquez votre adresse de livraison pour envoyer la commande.
+        </p>
+        <p id="closedHint" class="hint" hidden>
+          <span>Le restaurant est fermé pour le moment : vous ne pouvez pas commander.</span>
+          <b id="closedWhy"></b>
         </p>
         <a id="send" class="btn main off" target="_blank" rel="noopener"
           >Envoyer la commande sur WhatsApp</a

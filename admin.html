@@ -36,6 +36,8 @@
           <button class="on" data-tab="tab-banner">Bannière et promo</button>
           <button data-tab="tab-videos">Vidéos Découvrir</button>
           <button data-tab="tab-dishes">Plats</button>
+          <button data-tab="tab-hours">Ouverture</button>
+          <button data-tab="tab-reviews">Avis</button>
         </nav>
 
         <section id="tab-banner">
@@ -96,6 +98,51 @@
             aria-label="Rechercher un plat"
           />
           <div id="dishList"></div>
+        </section>
+
+        <section id="tab-hours" hidden>
+          <h2>Statut du restaurant</h2>
+          <div class="card">
+            <label class="check">
+              <input id="closedToggle" type="checkbox" />
+              Restaurant fermé : les clients ne peuvent plus envoyer de commande
+            </label>
+            <label for="closedReason">Raison (facultatif, affichée aux clients)</label>
+            <input
+              id="closedReason"
+              type="text"
+              maxlength="120"
+              placeholder="Ex. : Fermeture exceptionnelle, retour demain à 12h"
+            />
+            <button id="saveStatus" class="btn">Enregistrer le statut</button>
+            <p class="hint">
+              Quand le restaurant est ouvert, le site suit les horaires ci-dessous.
+            </p>
+          </div>
+          <h2>Horaires d'ouverture</h2>
+          <div class="card" id="hoursList"></div>
+          <button id="saveHours" class="btn">Enregistrer les horaires</button>
+        </section>
+
+        <section id="tab-reviews" hidden>
+          <h2>Ajouter un avis</h2>
+          <div class="card">
+            <label for="rvName">Nom du client</label>
+            <input id="rvName" type="text" maxlength="60" />
+            <label for="rvRating">Note</label>
+            <select id="rvRating">
+              <option value="5">★★★★★ (5)</option>
+              <option value="4">★★★★☆ (4)</option>
+              <option value="3">★★★☆☆ (3)</option>
+              <option value="2">★★☆☆☆ (2)</option>
+              <option value="1">★☆☆☆☆ (1)</option>
+            </select>
+            <label for="rvText">Avis</label>
+            <textarea id="rvText" rows="3" maxlength="300"></textarea>
+            <button id="rvAdd" class="btn">Publier l'avis</button>
+          </div>
+          <h2>Avis enregistrés</h2>
+          <div class="card" id="rvList"></div>
         </section>
       </main>
     </div>
