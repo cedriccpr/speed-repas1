@@ -19,12 +19,13 @@ npm run preview   # prévisualise le site généré
 ├── index.html               Structure de la page
 ├── admin.html               Page d'administration (accès par connexion)
 ├── supabase/setup.sql       Tables et règles de sécurité de la base de données
-├── public/                  Fichiers copiés tels quels (logo, icône, robots.txt)
+├── public/                  Fichiers copiés tels quels (robots.txt)
 ├── design/                  Fichiers sources (logo d'origine)
 ├── src/
 │   ├── main.js              Point d'entrée du site
 │   ├── admin/               Espace administrateur (api.js, main.js, admin.css)
 │   ├── config.js            Lecture des variables d'environnement
+│   ├── assets/              Logo et icône du site
 │   ├── data/site.js         Carte, prix, horaires, contacts, page « À propos »
 │   ├── i18n/translations.js Traductions français → anglais
 │   ├── utils/format.js      Fonctions utilitaires (prix, heures, recherche)
